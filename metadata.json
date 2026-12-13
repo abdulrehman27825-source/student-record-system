@@ -1,0 +1,6 @@
+{
+  "name": "Student Record Management System (SRMS)",
+  "description": "University Student Record Management System built with React, FastAPI, PostgreSQL, and custom Python Data Structures & Algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
